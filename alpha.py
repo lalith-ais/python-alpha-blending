@@ -33,7 +33,7 @@ def main():
 
 	# Main message areas - adjusted for smaller screen
 	large_rect = pygame.Rect(40, 40, 400, 180)
-	small_rect = pygame.Rect(60, 70, 360, 70)
+	small_rect = pygame.Rect(60, 90, 360, 70)
 	
 	while (1):
 
@@ -58,17 +58,17 @@ def main():
 		screen.blit(text, (large_rect.x + 10, large_rect.y ))
 		
 		text2 = small_font.render("Small rectangle blends with larger one", True, TEXT_COLOR)
-		screen.blit(text2, (WIDTH//2 - text2.get_width()//2, large_rect.y + 35))
+		screen.blit(text2, (WIDTH//2 - text2.get_width()//2, large_rect.y + 55))
 		
 		# Draw instructions
-		instructions = font.render("Alpha Blending Demo", True, (220, 220, 220))
+		instructions = font.render("Alpha Blending Demo", True, (0, 255, 0))
 		screen.blit(instructions, (WIDTH//2 - instructions.get_width()//2, 10))
 		
 		
 		
 		# Draw the rectangles outlines for clarity
-		pygame.draw.rect(screen, (255, 255, 255), large_rect, 1, 10)
-		pygame.draw.rect(screen, (255, 255, 255), small_rect, 1, 5)
+		#pygame.draw.rect(screen, (0, 0, 0), large_rect, 1, 10)
+		#pygame.draw.rect(screen, ( 0, 0, 0), small_rect, 1, 5)
 		
 		pygame.display.flip()
 		clock.tick(60)
