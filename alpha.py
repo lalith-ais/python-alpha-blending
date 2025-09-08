@@ -54,10 +54,10 @@ def main():
 		screen.blit(temp_surface, (0, 0))
 		
 		# Draw text - split into multiple lines for smaller screen
-		text = font.render("Preserves alpha", True, TEXT_COLOR)
+		text = font.render("alpha = 127", True, TEXT_COLOR)
 		screen.blit(text, (large_rect.x + 10, large_rect.y ))
 		
-		text2 = small_font.render("Small rectangle blends with larger one", True, TEXT_COLOR)
+		text2 = small_font.render("alpha=127  but cumulative with lower layer", True, TEXT_COLOR)
 		screen.blit(text2, (WIDTH//2 - text2.get_width()//2, large_rect.y + 55))
 		
 		# Draw instructions
