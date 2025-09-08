@@ -12,8 +12,8 @@ screen = pygame.display.set_mode((WIDTH, HEIGHT))
 pygame.display.set_caption("Alpha Blending Demo")
 
 # Colors
-LARGE_ALPHA = (30, 30, 60, 180)  # RGBA for the larger rectangle
-SMALL_ALPHA = (80, 120, 200, 160)  # RGBA for the smaller rectangle
+LARGE_ALPHA = (0, 0, 0, 127)  # RGBA for the larger rectangle
+SMALL_ALPHA = (0, 0, 0, 127)  # RGBA for the smaller rectangle
 TEXT_COLOR = (240, 240, 240)
 
 font =  pygame.font.Font("RobotoCondensed-Light.ttf", 20)
